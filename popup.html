@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <img src="/icons/round128.png" class="logo" alt="First To Apply">
+    </div>
+	  <h1>First To Apply</h1>
+	  <p>Filter jobs by posting date</p>
+    
+    <div class="options">
+      <button class="filter-btn" data-seconds="300">Last 5 min</button>
+      <button class="filter-btn" data-seconds="900">Last 15 min</button>
+      <button class="filter-btn" data-seconds="1800">Last 30 min</button>
+      <button class="filter-btn" data-seconds="3600">Last 1 hour</button>
+      <button class="filter-btn" data-seconds="21600">Last 6 hours</button>
+      <button class="filter-btn" data-seconds="86400">Last 24 hours</button>
+    </div>
+
+    <div class="custom-section">
+      <input type="number" id="customMinutes" placeholder="Enter minutes" min="1">
+      <button id="applyCustom">Apply Custom</button>
+    </div>
+
+    <div id="status"></div>
+
+    <footer>
+      <p>Created by <strong>morbm</strong></p>
+      <a href="https://github.com/morbm/linkedin-first-to-apply" target="_blank">View on GitHub</a>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
